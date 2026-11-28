@@ -1,0 +1,55 @@
+TIMOFEI CHAURA
+Gomel, Belarus (Remote / Open to Relocation)
++375 (44) 599-71-55 | timchaura@gmail.com | linkedin.com/in/timofei-chaura | Telegram: @tim_chaura
+
+PROFESSIONAL SUMMARY
+Mid-level .NET & Fullstack Software Engineer with 2.5+ years of hands-on development experience building scalable web applications, modernizing legacy systems, and integrating AI-driven engineering workflows. Proven track record across C#/.NET (ASP.NET Core, .NET Framework, Entity Framework), frontend frameworks (React, TypeScript, Aurelia UI), and cloud/DevOps tooling (Microsoft Azure, Docker, CI/CD). Experienced in designing autonomous AI coding, QA, and bugfix pipelines (Claude, Codex, MCP) that streamline delivery and improve code quality.
+
+TECHNICAL SKILLS
+- Languages & Backend: C#, ASP.NET Core, ASP.NET, .NET Framework, Entity Framework, MediatR, LINQ, MAUI, WPF, Classic ASP, PHP, Python (Flask, SQLAlchemy), Node.js
+- Frontend: React, TypeScript, JavaScript, Aurelia UI, AngularJS, jQuery, HTML5, CSS3
+- Databases & Storage: Microsoft SQL Server (MSSQL), Transact-SQL (T-SQL), SQLite, Azure Blob Storage, NoSQL
+- Cloud, DevOps & Testing: Microsoft Azure, Docker, CI/CD Pipelines, PowerShell, Apache JMeter, Playwright, Camunda, OpenAPI
+- AI Engineering & Automation: Claude, Codex, Model Context Protocol (MCP), Custom AI Agents & Skills, Spec-Driven Development, Autonomous Jira-to-PR Pipelines
+- Tools & Methodologies: Git, Atlassian Jira, Atlassian Confluence, Redmine, Work Breakdown Structure (WBS)
+
+WORK EXPERIENCE
+
+Software Developer | Syberry CIS
+December 2024 – November 2026 | Remote / Belarus
+- Engineered full-stack features and maintained enterprise web applications across C#/.NET (ASP.NET, .NET Framework), Classic ASP, React, and Aurelia UI using a spec-driven development approach.
+- Developed and tested a Proof of Concept (POC) for an autonomous bugfix agent achieving an 87% success rate, securing client approval for the solution.
+- Built end-to-end autonomous AI development pipelines (from Jira ticket to Pull Request) and configured project-specific AI harnesses, custom skills, agents, and MCP integrations using Claude and Codex while optimizing token consumption.
+- Contributed to the development and debugging of Syberry's autonomous AI task worker, proposing runbook pipeline improvements, and participated in building the Davinci QA agent pipeline.
+- Led AI-driven codebase migration from Classic ASP to PHP; enhanced the Coding Agent conversion skill instructions to prevent recurring bugs and simplify the migration workflow.
+- Developed a complex Apache JMeter page profiling solution to support performance analysis and bottleneck identification.
+- Automated internal workflows with PowerShell scripts (volusion-internal) to accelerate delivery, and proactively proposed repository updates to strengthen security during security update cycles.
+- Managed relational and non-relational data layers using MSSQL, SQLite, and Azure Blob Storage; containerized services with Docker and orchestrated business processes with Camunda and Playwright scraping.
+- Improved team delivery transparency and onboarding by refining Work Breakdown Structure (WBS) documentation and updating technical onboarding guides.
+- Maintained and optimized Microsoft Azure services and CI/CD pipelines across active and legacy (.NET Framework, Classic ASP) projects.
+
+Fullstack Developer | Freelance
+November 2023 – March 2024 | Minsk / Remote
+- Architected and delivered a production web-based digital menu application for a multi-city restaurant chain operating in Minsk, Batumi, and Tbilisi.
+- Built a custom administrative panel enabling restaurant staff to manage and customize menu offerings independently.
+- Implemented the full stack using Python, Flask, SQLAlchemy, HTML5, CSS3, JavaScript, and jQuery.
+
+Graphic Designer & Process Automation Specialist | Belarusian State University of Informatics and Radioelectronics (BSUIR)
+December 2022 – May 2024 | Belarus
+- Automated internal educational content workflows using Python scripts and integrated AI tools into material production processes.
+- Developed responsive HTML/CSS layouts for digital educational materials and authored interactive assessments for the Moodle LMS.
+- Designed visual educational assets using Adobe Illustrator.
+
+EDUCATION
+Belarusian State University of Informatics and Radioelectronics (BSUIR) — Minsk, Belarus
+Degree in Programmer-Marketing (Faculty of Engineering and Economics) | Graduated 2025
+
+TRAINING & CERTIFICATIONS
+- Syberry English for Communication Course (B2) — Syberry (2026)
+- .NET Development Training — EPAM Training Center, Belarus (2022)
+- DELF B2 French Certification — France Éducation international (2021)
+
+LANGUAGES
+- Russian: Native
+- English: B2 (Upper-Intermediate)
+- French: B2 (Upper-Intermediate, DELF B2 Certified)

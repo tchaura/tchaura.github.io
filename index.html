@@ -1,158 +1,1065 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="scroll-smooth">
 <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>About me</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="styles.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Timofei Chaura — .NET AI Software Engineer</title>
+  <meta
+    name="description"
+    content="Timofei Chaura — Mid-level .NET AI Software Engineer with 2.5+ years of experience in C#/.NET, React, TypeScript, Microsoft Azure, and autonomous AI engineering pipelines."
+  />
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23111827'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23FFFFFF' font-family='system-ui,sans-serif' font-size='13' font-weight='700'%3ETC%3C/text%3E%3C/svg%3E"
+  />
+
+  <!-- Google Fonts: Plus Jakarta Sans, Inter & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            canvas: '#FAFAFA',
+            ink: '#111827',
+            muted: '#4B5563',
+            subtle: '#6B7280',
+            accent: {
+              DEFAULT: '#1D4ED8',
+              hover: '#1E40AF',
+              soft: '#EFF6FF',
+              border: '#BFDBFE',
+            },
+          },
+          fontFamily: {
+            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+            display: ['Plus Jakarta Sans', 'Inter', 'system-ui', 'sans-serif'],
+            mono: ['JetBrains Mono', 'ui-monospace', 'SFMono-Regular', 'monospace'],
+          },
+          boxShadow: {
+            card: '0 1px 2px 0 rgba(17, 24, 39, 0.04)',
+            'card-hover': '0 10px 28px -8px rgba(17, 24, 39, 0.08), 0 4px 10px -4px rgba(29, 78, 216, 0.06)',
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    /* Editorial fine-tuning */
+    ::selection {
+      background-color: #DBEAFE;
+      color: #111827;
+    }
+
+    .editorial-grid-bg {
+      background-image:
+        linear-gradient(to right, rgba(17, 24, 39, 0.03) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(17, 24, 39, 0.03) 1px, transparent 1px);
+      background-size: 48px 48px;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto !important;
+      }
+    }
+  </style>
 </head>
-<body>
-    <nav class="navbar">
-        <a href="#home" id="homeLink">Home</a>
-        <a href="#skills" id="skillsLink">Skills</a>
-        <a href="#projects" id="projectsLink">Projects</a>
-        <a href="#socials " id="socialsLink">Social</a>
-    </nav>
-    <div class="sections" id="sections">
-        <section id="home">
-                <div class="circle" id="one"></div>
-                <div class="circle" id="two"></div>
-                <div class="circle" id="three"></div>
-            <h1>Hello!👋</h1>
-            <p>I'm Tim Chaura. I study at <img src="img/bsuir.png" width="20px"> BSUIR at the faculty of Engineering and Economics.</p>
-            <p>Let me tell you a bit about myself</p>
-            <img class="scroll-down" src="img/cursor.png" width="40px">
-        </section>
-        <section id="skills">
-            <div class="circle" id="five"></div>
-            <div class="circle" id="six"></div>
-            <div class="circle" id="four"></div>
-            
-            <div class="container">
-                <h1 class="header">My skills</h1>
-                <div class="skills-list">
-                    <li class="skill">
-                        <img src="img/settings.png" alt=".NET" id="dotnet">
-                        <div>
-                            <h1>.NET</h1>
-                            <p>1+ year of experience</p>
-                        </div>
-                    </li>
-                    <li class="skill">
-                        <img src="img/java.png" alt="Java" id="java">
-                        <div>
-                            <h1>Java</h1>
-                            <p>Half a year of experience</p>
-                        </div>
-                    </li>
-                    <li class="skill">
-                        <img src="img/python.png" alt="Python" id="python" >
-                        <div>
-                            <h1>Python</h1>
-                            <p>1+ year of experience</p>
-                        </div>
-                    </li>
-                    <li class="skill">
-                        <img src="img/html.png" alt="HTML" id="html" >
-                        <div>
-                            <h1>HTML / CSS / JS</h1>
-                            <p>Half a year of experience</p>
-                        </div>
-                    </li>
-                    <li class="skill">
-                        <img src="img/c-.png" alt="C++" id="cpp" >
-                        <div>
-                            <h1>C++</h1>
-                            <p>Half a year of experience</p>
-                        </div>
-                    </li>
-                    <li class="skill">
-                        <img src="img/sql.png" alt="SQL" id="sql" >
-                        <div>
-                            <h1>SQL</h1>
-                            <p>Half a year of experience</p>
-                        </div>
-                    </li>
-                    <li class="skill">
-                        <img src="img/more.png" alt="More" id="more" >
-                        <div>
-                            <h1>Other</h1>
-                            <p>Bootstrap, Django, JakartaEE</p>
-                        </div>
-                    </li>
-                </div>
-            </div>
-        </section>
-        <section id="projects">
-            <div class="circle" id="seven"></div>
-            <div class="circle" id="eight"></div>
-            <div class="circle" id="nine"></div>
-            <div class="container">
-                <h1 class="header">My projects</h1>
-                <div class="project-list">
-                    <a class="project" href="https://github.com/tchaura/django-hotel-project">
-                        <img src="img/django.png"  alt="django-hotel-project" id="hotel">
-                        <div>
-                            <h1>Django Hotel Project</h1>
-                            <p>Fullstack hotel site project with Django backend</p>
-                        </div>
-                    </a>
-                    <a class="project" href="http://ddu574.minsk.edu.by">
-                        <img src="img/school.png"  alt="kindergarten" id="kindergarten">
-                        <div>
-                            <h1>Kindergarten site</h1>
-                            <p>Redesign for Minsk kindergarten N574</p>
-                        </div>
-                    </a>
-                    <a class="project" href="https://github.com/tchaura/project-oop">
-                        <img src="img/snake.png"  alt="workshop" id="workshop">
-                        <div>
-                            <h1>Python Workshop Project</h1>
-                            <p>Simple console application imitating workshop functionality</p>
-                        </div>
-                    </a>
-                </div>
-            </div>
-        </section>
-        <section id="socials">
-            <div class="circle" id="ten"></div>
-            <div class="circle" id="eleven"></div>
-            <div class="circle" id="twelve"></div>
-            <div class="container">
-                <h1 class="header">My social media</h1>
-                <div class="social-list">
-                    
-                    <a class="social" href="https://github.com/tchaura">
-                        <img src="img/commit-git.png"  alt="Github" id="github">
-                        <h1>Github</h1>
-                    </a>
-                    
-                    <a class="social" href="https://t.me/timmtimych">
-                        <img src="img/telegram.png" alt="Telegram"  id="telegram">
-                        <h1>Telegram</h1>
-                    </a>
-                    <a class="social" href="https://www.linkedin.com/in/timofei-chaura-a03551242/">
-                        <img src="img/linkedin.png" alt="Linkedin"  id="linkedin">
-                        <h1>Linkedin</h1>
-                    </a>
-                    <a class="social" href="https://instagram.com/tim_chaura">
-                        
-                        <img src="img/instagram.png" alt="Instagram"  id="instagram">
-                        <h1>Instagram</h1>
-                        
-                    </a>
-                    <a class="social" href="https://www.codewars.com/users/tchaura">
-                        <img src="img/coding.png" alt="Codewars"  id="codewars">
-                        <h1>Codewars</h1>
-                    </a>
-                </div>
-            </siv>
-        </section>
+<body class="bg-canvas text-ink font-sans antialiased overflow-x-hidden">
+  <!-- Skip to Main Content -->
+  <a
+    href="#main-content"
+    class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-50 focus:rounded-lg focus:bg-accent focus:px-4 focus:py-2 focus:text-sm focus:font-medium focus:text-white focus:shadow-lg"
+  >
+    Skip to main content
+  </a>
+
+  <!-- Sticky Top Navigation -->
+  <header
+    id="site-header"
+    class="sticky top-0 z-40 border-b border-gray-200/80 bg-canvas/85 backdrop-blur-md transition-shadow duration-200"
+  >
+    <div class="mx-auto flex max-w-5xl items-center justify-between px-5 py-3.5 sm:px-8">
+      <!-- Brand / Name -->
+      <a
+        href="#hero"
+        class="group inline-flex items-center gap-2.5 text-sm font-semibold tracking-tight text-ink focus:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 rounded-md"
+        aria-label="Timofei Chaura — Back to top"
+      >
+        <span
+          class="flex h-8 w-8 items-center justify-center rounded-lg bg-ink font-display text-xs font-bold tracking-wider text-white transition-colors duration-200 group-hover:bg-accent"
+          aria-hidden="true"
+        >
+          TC
+        </span>
+        <span class="font-display text-[15px] font-bold tracking-tight">Timofei Chaura</span>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav class="hidden items-center gap-7 md:flex" aria-label="Primary navigation">
+        <a
+          href="#about"
+          class="nav-link text-sm font-medium text-muted transition-colors duration-150 hover:text-ink focus:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 rounded"
+        >
+          About
+        </a>
+        <a
+          href="#experience"
+          class="nav-link text-sm font-medium text-muted transition-colors duration-150 hover:text-ink focus:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 rounded"
+        >
+          Experience
+        </a>
+        <a
+          href="#projects"
+          class="nav-link text-sm font-medium text-muted transition-colors duration-150 hover:text-ink focus:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 rounded"
+        >
+          Projects
+        </a>
+        <a
+          href="#education"
+          class="nav-link text-sm font-medium text-muted transition-colors duration-150 hover:text-ink focus:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 rounded"
+        >
+          Education
+        </a>
+        <a
+          href="#contact"
+          class="inline-flex items-center gap-1.5 rounded-full bg-ink px-4 py-1.5 text-sm font-medium text-white transition-all duration-200 hover:bg-accent focus:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2"
+        >
+          Contact
+        </a>
+      </nav>
+
+      <!-- Mobile Menu Button -->
+      <button
+        id="mobile-menu-toggle"
+        type="button"
+        class="inline-flex h-10 w-10 items-center justify-center rounded-lg border border-gray-200 bg-white text-ink transition-colors hover:bg-gray-50 focus:outline-none focus-visible:ring-2 focus-visible:ring-accent md:hidden"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="mobile-menu"
+      >
+        <svg
+          id="menu-icon-open"
+          class="h-5 w-5"
+          fill="none"
+          viewBox="0 0 24 24"
+          stroke="currentColor"
+          stroke-width="1.8"
+          aria-hidden="true"
+        >
+          <path stroke-linecap="round" stroke-linejoin="round" d="M4 7h16M4 12h16M4 17h16" />
+        </svg>
+        <svg
+          id="menu-icon-close"
+          class="hidden h-5 w-5"
+          fill="none"
+          viewBox="0 0 24 24"
+          stroke="currentColor"
+          stroke-width="1.8"
+          aria-hidden="true"
+        >
+          <path stroke-linecap="round" stroke-linejoin="round" d="M6 6l12 12M18 6l-12 12" />
+        </svg>
+      </button>
     </div>
-    <script src="script.js"></script>
+
+    <!-- Mobile Navigation Drawer -->
+    <div
+      id="mobile-menu"
+      class="hidden border-t border-gray-200/80 bg-white/95 backdrop-blur-md md:hidden"
+      aria-label="Mobile navigation"
+    >
+      <nav class="mx-auto flex max-w-5xl flex-col gap-1 px-5 py-4" aria-label="Mobile navigation links">
+        <a
+          href="#about"
+          class="mobile-nav-link rounded-lg px-3 py-2.5 text-sm font-medium text-muted transition-colors hover:bg-gray-50 hover:text-ink"
+        >
+          About &amp; Skills
+        </a>
+        <a
+          href="#experience"
+          class="mobile-nav-link rounded-lg px-3 py-2.5 text-sm font-medium text-muted transition-colors hover:bg-gray-50 hover:text-ink"
+        >
+          Work Experience
+        </a>
+        <a
+          href="#projects"
+          class="mobile-nav-link rounded-lg px-3 py-2.5 text-sm font-medium text-muted transition-colors hover:bg-gray-50 hover:text-ink"
+        >
+          Featured Projects
+        </a>
+        <a
+          href="#education"
+          class="mobile-nav-link rounded-lg px-3 py-2.5 text-sm font-medium text-muted transition-colors hover:bg-gray-50 hover:text-ink"
+        >
+          Education &amp; Certifications
+        </a>
+        <a
+          href="#contact"
+          class="mobile-nav-link mt-2 inline-flex items-center justify-center rounded-lg bg-accent px-4 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-accent-hover"
+        >
+          Get in Touch
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- 1. HERO SECTION -->
+    <section id="hero" class="relative border-b border-gray-200/80 editorial-grid-bg">
+      <div
+        class="pointer-events-none absolute inset-x-0 top-0 h-40 bg-gradient-to-b from-canvas to-transparent"
+        aria-hidden="true"
+      ></div>
+      <div
+        class="pointer-events-none absolute inset-x-0 bottom-0 h-28 bg-gradient-to-t from-canvas to-transparent"
+        aria-hidden="true"
+      ></div>
+
+      <div class="relative mx-auto max-w-5xl px-5 py-16 sm:px-8 sm:py-24 lg:py-28">
+        <!-- Status Pill -->
+        <div class="mb-7 inline-flex items-center gap-2.5 rounded-full border border-gray-200 bg-white px-3.5 py-1.5 text-xs font-medium text-muted shadow-card">
+          <span class="relative flex h-2 w-2" aria-hidden="true">
+            <span class="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-400 opacity-75"></span>
+            <span class="relative inline-flex h-2 w-2 rounded-full bg-emerald-500"></span>
+          </span>
+          <span>Available for Office, Remote &amp; Relocation · Belarus</span>
+        </div>
+
+        <!-- Headline -->
+        <h1 class="max-w-4xl font-display text-3xl font-bold tracking-tight text-ink sm:text-5xl lg:text-[3.35rem] lg:leading-[1.1]">
+          Hi, I&rsquo;m Timofei Chaura &mdash; a
+          <span class="text-accent">.NET AI Software Engineer</span>
+          based in Belarus.
+        </h1>
+
+        <!-- Subheadline -->
+        <p class="mt-6 max-w-2xl text-base leading-relaxed text-muted sm:text-lg sm:leading-relaxed">
+          Mid-level .NET AI engineer with 2.5+ years of experience building scalable web applications across C#/.NET, React, and Microsoft Azure, and designing autonomous AI coding and QA pipelines that accelerate software delivery.
+        </p>
+
+        <!-- Primary & Secondary CTAs -->
+        <div class="mt-9 flex flex-wrap items-center gap-3.5">
+          <a
+            href="./files/Timofei_Chaura_CV.pdf"
+            download="Timofei_Chaura_CV.pdf"
+            class="inline-flex items-center gap-2 rounded-lg bg-accent px-5 py-3 text-sm font-semibold text-white shadow-sm transition-all duration-200 hover:-translate-y-0.5 hover:bg-accent-hover hover:shadow-md focus:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2"
+            aria-label="Download Timofei Chaura CV as PDF"
+          >
+            <svg class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v12m0 0l-4-4m4 4l4-4M4 17v2a2 2 0 002 2h12a2 2 0 002-2v-2" />
+            </svg>
+            Download CV
+          </a>
+
+          <a
+            href="#contact"
+            class="inline-flex items-center gap-2 rounded-lg border border-gray-300 bg-white px-5 py-3 text-sm font-semibold text-ink shadow-card transition-all duration-200 hover:-translate-y-0.5 hover:border-gray-400 hover:bg-gray-50 focus:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2"
+          >
+            Get in Touch
+            <svg class="h-4 w-4 text-muted" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+            </svg>
+          </a>
+        </div>
+
+        <!-- Social Links -->
+        <div class="mt-8 flex flex-wrap items-center gap-5 text-sm font-medium text-muted">
+          <a
+            href="https://www.linkedin.com/in/timofei-chaura"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center gap-2 transition-colors duration-150 hover:text-accent focus:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 rounded"
+            aria-label="Timofei Chaura on LinkedIn (opens in new tab)"
+          >
+            <svg class="h-4 w-4" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z" />
+            </svg>
+            LinkedIn
+          </a>
+
+          <span class="text-gray-300" aria-hidden="true">/</span>
+
+          <a
+            href="https://t.me/tim_chaura"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center gap-2 transition-colors duration-150 hover:text-accent focus:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 rounded"
+            aria-label="Message @tim_chaura on Telegram (opens in new tab)"
+          >
+            <svg class="h-4 w-4" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z" />
+            </svg>
+            Telegram (@tim_chaura)
+          </a>
+
+          <span class="text-gray-300" aria-hidden="true">/</span>
+
+          <a
+            href="mailto:timchaura@gmail.com"
+            class="inline-flex items-center gap-2 transition-colors duration-150 hover:text-accent focus:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 rounded"
+            aria-label="Send email to timchaura@gmail.com"
+          >
+            <svg class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+            </svg>
+            timchaura@gmail.com
+          </a>
+        </div>
+
+        <!-- Editorial Highlight Metrics Strip -->
+        <div class="mt-14 grid grid-cols-1 gap-6 border-t border-gray-200/80 pt-8 sm:grid-cols-3">
+          <div>
+            <p class="font-display text-2xl font-bold tracking-tight text-ink">2.5+ yrs</p>
+            <p class="mt-1 text-xs font-medium uppercase tracking-wider text-subtle">.NET &amp; Software Engineering</p>
+          </div>
+          <div>
+            <p class="font-display text-2xl font-bold tracking-tight text-accent">AI &amp; Spec-Driven Dev</p>
+            <p class="mt-1 text-xs font-medium uppercase tracking-wider text-subtle">Autonomous Delivery &amp; AI Pipelines</p>
+          </div>
+          <div>
+            <p class="font-display text-2xl font-bold tracking-tight text-ink">EN · FR · RU</p>
+            <p class="mt-1 text-xs font-medium uppercase tracking-wider text-subtle">Languages</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. ABOUT & CORE SKILLS -->
+    <section id="about" class="scroll-mt-20 border-b border-gray-200/80 py-16 sm:py-24">
+      <div class="mx-auto max-w-5xl px-5 sm:px-8">
+        <div class="reveal grid gap-12 lg:grid-cols-12 lg:gap-10">
+          <!-- Left Column: Section Heading & Bio -->
+          <div class="lg:col-span-5">
+            <p class="font-mono text-xs font-medium uppercase tracking-widest text-accent">01 / About &amp; Skills</p>
+            <h2 class="mt-3 font-display text-2xl font-bold tracking-tight text-ink sm:text-3xl">
+              Engineering reliable systems &amp; AI-accelerated workflows.
+            </h2>
+            <div class="mt-5 space-y-4 text-[15px] leading-relaxed text-muted">
+              <p>
+                I am a mid-level .NET AI Software Engineer with over 2.5 years of hands-on experience delivering scalable enterprise applications, modernizing legacy systems, and building production web platforms end-to-end.
+              </p>
+              <p>
+                My core strengths span C#/.NET, React, TypeScript, Microsoft Azure, and architecting autonomous AI engineering, QA, and codebase migration pipelines powered by Claude, Codex, and MCP.
+              </p>
+              <p>
+                I am currently looking for office, remote, or relocation-friendly .NET AI engineering opportunities where I can solve complex architectural challenges and help teams ship higher-quality software faster.
+              </p>
+            </div>
+          </div>
+
+          <!-- Right Column: Categorized Skill Tags -->
+          <div class="lg:col-span-7">
+            <div class="grid gap-4 sm:grid-cols-2">
+              <!-- Category 1: Technical Skills -->
+              <div class="rounded-2xl border border-gray-200 bg-white p-5 shadow-card transition-all duration-200 hover:border-gray-300 hover:shadow-card-hover">
+                <h3 class="flex items-center gap-2 font-display text-sm font-bold text-ink">
+                  <span class="h-2 w-2 rounded-full bg-accent" aria-hidden="true"></span>
+                  Backend &amp; Frontend
+                </h3>
+                <div class="mt-3.5 flex flex-wrap gap-2">
+                  <span class="rounded-md border border-accent-border bg-accent-soft px-2.5 py-1 text-xs font-medium text-accent">C# / ASP.NET Core</span>
+                  <span class="rounded-md border border-gray-200 bg-gray-50 px-2.5 py-1 text-xs font-medium text-ink">.NET Framework</span>
+                  <span class="rounded-md border border-gray-200 bg-gray-50 px-2.5 py-1 text-xs font-medium text-ink">Entity Framework</span>
+                  <span class="rounded-md border border-accent-border bg-accent-soft px-2.5 py-1 text-xs font-medium text-accent">React &amp; TypeScript</span>
+                  <span class="rounded-md border border-gray-200 bg-gray-50 px-2.5 py-1 text-xs font-medium text-ink">Aurelia UI</span>
+                  <span class="rounded-md border border-gray-200 bg-gray-50 px-2.5 py-1 text-xs font-medium text-ink">Python (Flask)</span>
+                  <span class="rounded-md border border-gray-200 bg-gray-50 px-2.5 py-1 text-xs font-medium text-ink">PHP &amp; Node.js</span>
+                </div>
+              </div>
+
+              <!-- Category 2: Data & Cloud -->
+              <div class="rounded-2xl border border-gray-200 bg-white p-5 shadow-card transition-all duration-200 hover:border-gray-300 hover:shadow-card-hover">
+                <h3 class="flex items-center gap-2 font-display text-sm font-bold text-ink">
+                  <span class="h-2 w-2 rounded-full bg-ink" aria-hidden="true"></span>
+                  Cloud, Data &amp; DevOps
+                </h3>
+                <div class="mt-3.5 flex flex-wrap gap-2">
+                  <span class="rounded-md border border-accent-border bg-accent-soft px-2.5 py-1 text-xs font-medium text-accent">Microsoft Azure</span>
+                  <span class="rounded-md border border-gray-200 bg-gray-50 px-2.5 py-1 text-xs font-medium text-ink">MSSQL / T-SQL</span>
+                  <span class="rounded-md border border-gray-200 bg-gray-50 px-2.5 py-1 text-xs font-medium text-ink">Docker</span>
+                  <span class="rounded-md border border-gray-200 bg-gray-50 px-2.5 py-1 text-xs font-medium text-ink">CI/CD Pipelines</span>
+                  <span class="rounded-md border border-gray-200 bg-gray-50 px-2.5 py-1 text-xs font-medium text-ink">Azure Blob Storage</span>
+                  <span class="rounded-md border border-gray-200 bg-gray-50 px-2.5 py-1 text-xs font-medium text-ink">SQLite &amp; NoSQL</span>
+                </div>
+              </div>
+
+              <!-- Category 3: AI Engineering & Tools -->
+              <div class="rounded-2xl border border-gray-200 bg-white p-5 shadow-card transition-all duration-200 hover:border-gray-300 hover:shadow-card-hover">
+                <h3 class="flex items-center gap-2 font-display text-sm font-bold text-ink">
+                  <span class="h-2 w-2 rounded-full bg-accent" aria-hidden="true"></span>
+                  AI Engineering &amp; Tools
+                </h3>
+                <div class="mt-3.5 flex flex-wrap gap-2">
+                  <span class="rounded-md border border-accent-border bg-accent-soft px-2.5 py-1 text-xs font-medium text-accent">Claude &amp; Codex</span>
+                  <span class="rounded-md border border-accent-border bg-accent-soft px-2.5 py-1 text-xs font-medium text-accent">MCP &amp; AI Agents</span>
+                  <span class="rounded-md border border-gray-200 bg-gray-50 px-2.5 py-1 text-xs font-medium text-ink">Playwright</span>
+                  <span class="rounded-md border border-gray-200 bg-gray-50 px-2.5 py-1 text-xs font-medium text-ink">Apache JMeter</span>
+                  <span class="rounded-md border border-gray-200 bg-gray-50 px-2.5 py-1 text-xs font-medium text-ink">Camunda</span>
+                  <span class="rounded-md border border-gray-200 bg-gray-50 px-2.5 py-1 text-xs font-medium text-ink">PowerShell &amp; Git</span>
+                </div>
+              </div>
+
+              <!-- Category 4: Soft Skills & Methodologies -->
+              <div class="rounded-2xl border border-gray-200 bg-white p-5 shadow-card transition-all duration-200 hover:border-gray-300 hover:shadow-card-hover">
+                <h3 class="flex items-center gap-2 font-display text-sm font-bold text-ink">
+                  <span class="h-2 w-2 rounded-full bg-ink" aria-hidden="true"></span>
+                  Delivery &amp; Soft Skills
+                </h3>
+                <div class="mt-3.5 flex flex-wrap gap-2">
+                  <span class="rounded-md border border-gray-200 bg-gray-50 px-2.5 py-1 text-xs font-medium text-ink">Spec-Driven Dev</span>
+                  <span class="rounded-md border border-gray-200 bg-gray-50 px-2.5 py-1 text-xs font-medium text-ink">WBS &amp; Estimation</span>
+                  <span class="rounded-md border border-gray-200 bg-gray-50 px-2.5 py-1 text-xs font-medium text-ink">Jira &amp; Confluence</span>
+                  <span class="rounded-md border border-gray-200 bg-gray-50 px-2.5 py-1 text-xs font-medium text-ink">Technical Onboarding</span>
+                  <span class="rounded-md border border-gray-200 bg-gray-50 px-2.5 py-1 text-xs font-medium text-ink">Client Communication</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. WORK EXPERIENCE (TIMELINE LAYOUT) -->
+    <section id="experience" class="scroll-mt-20 border-b border-gray-200/80 py-16 sm:py-24">
+      <div class="mx-auto max-w-5xl px-5 sm:px-8">
+        <div class="reveal max-w-2xl">
+          <p class="font-mono text-xs font-medium uppercase tracking-widest text-accent">02 / Work Experience</p>
+          <h2 class="mt-3 font-display text-2xl font-bold tracking-tight text-ink sm:text-3xl">
+            Career Timeline
+          </h2>
+          <p class="mt-3 text-[15px] text-muted">
+            From educational workflow automation and production freelance web platforms to enterprise .NET engineering and autonomous AI delivery pipelines.
+          </p>
+        </div>
+
+        <ol class="reveal relative mt-12 space-y-10 border-l border-gray-200 pl-6 sm:pl-9">
+          <!-- Role 1: Syberry CIS -->
+          <li class="relative">
+            <span
+              class="absolute -left-[31px] top-1.5 flex h-3.5 w-3.5 items-center justify-center rounded-full border-2 border-accent bg-canvas sm:-left-[43px]"
+              aria-hidden="true"
+            >
+              <span class="h-1.5 w-1.5 rounded-full bg-accent"></span>
+            </span>
+
+            <article class="rounded-2xl border border-gray-200 bg-white p-6 shadow-card transition-all duration-200 hover:border-gray-300 hover:shadow-card-hover sm:p-7">
+              <div class="flex flex-col justify-between gap-2 sm:flex-row sm:items-baseline">
+                <div>
+                  <h3 class="font-display text-lg font-bold text-ink">
+                    Software Developer <span class="font-medium text-muted">at</span> Syberry CIS
+                  </h3>
+                  <p class="mt-0.5 text-sm text-subtle">Remote / Belarus</p>
+                </div>
+                <time class="inline-flex w-fit items-center rounded-full border border-accent-border bg-accent-soft px-3 py-1 font-mono text-xs font-medium text-accent">
+                  Dec 2024 – Nov 2026
+                </time>
+              </div>
+
+              <ul class="mt-5 space-y-2.5 text-[15px] leading-relaxed text-muted">
+                <li class="flex gap-3">
+                  <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-accent" aria-hidden="true"></span>
+                  <span>
+                    Developed and tested a Proof of Concept for an autonomous bugfix agent achieving an <strong class="font-semibold text-ink">87% success rate</strong>, securing client approval, and built end-to-end Jira-to-PR AI pipelines using Claude, Codex, custom skills, and MCP integrations.
+                  </span>
+                </li>
+                <li class="flex gap-3">
+                  <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-accent" aria-hidden="true"></span>
+                  <span>
+                    Engineered full-stack enterprise features across C#/.NET (ASP.NET, .NET Framework), Classic ASP, React, and Aurelia UI, backed by MSSQL, SQLite, Azure Blob Storage, Docker containers, Camunda workflows, and Playwright automation.
+                  </span>
+                </li>
+                <li class="flex gap-3">
+                  <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-accent" aria-hidden="true"></span>
+                  <span>
+                    Led AI-driven codebase migration from Classic ASP to PHP, built a complex Apache JMeter page profiling suite for bottleneck analysis, automated internal delivery via PowerShell, and maintained Microsoft Azure CI/CD pipelines.
+                  </span>
+                </li>
+              </ul>
+            </article>
+          </li>
+
+          <!-- Role 2: Freelance -->
+          <li class="relative">
+            <span
+              class="absolute -left-[31px] top-1.5 h-3.5 w-3.5 rounded-full border-2 border-gray-400 bg-canvas sm:-left-[43px]"
+              aria-hidden="true"
+            ></span>
+
+            <article class="rounded-2xl border border-gray-200 bg-white p-6 shadow-card transition-all duration-200 hover:border-gray-300 hover:shadow-card-hover sm:p-7">
+              <div class="flex flex-col justify-between gap-2 sm:flex-row sm:items-baseline">
+                <div>
+                  <h3 class="font-display text-lg font-bold text-ink">
+                    Fullstack Developer <span class="font-medium text-muted">at</span> Freelance
+                  </h3>
+                  <p class="mt-0.5 text-sm text-subtle">Minsk / Remote</p>
+                </div>
+                <time class="inline-flex w-fit items-center rounded-full border border-gray-200 bg-gray-50 px-3 py-1 font-mono text-xs font-medium text-muted">
+                  Nov 2023 – Mar 2024
+                </time>
+              </div>
+
+              <ul class="mt-5 space-y-2.5 text-[15px] leading-relaxed text-muted">
+                <li class="flex gap-3">
+                  <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-gray-400" aria-hidden="true"></span>
+                  <span>
+                    Architected and delivered a production digital menu web application for a multi-city restaurant chain operating across <strong class="font-semibold text-ink">Minsk, Batumi, and Tbilisi</strong>.
+                  </span>
+                </li>
+                <li class="flex gap-3">
+                  <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-gray-400" aria-hidden="true"></span>
+                  <span>
+                    Built a custom self-service administrative panel empowering restaurant staff to independently manage, localize, and customize menu offerings in real time.
+                  </span>
+                </li>
+                <li class="flex gap-3">
+                  <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-gray-400" aria-hidden="true"></span>
+                  <span>
+                    Implemented the complete backend and responsive frontend stack using Python, Flask, SQLAlchemy, HTML5, CSS3, JavaScript, and jQuery.
+                  </span>
+                </li>
+              </ul>
+            </article>
+          </li>
+
+          <!-- Role 3: BSUIR -->
+          <li class="relative">
+            <span
+              class="absolute -left-[31px] top-1.5 h-3.5 w-3.5 rounded-full border-2 border-gray-400 bg-canvas sm:-left-[43px]"
+              aria-hidden="true"
+            ></span>
+
+            <article class="rounded-2xl border border-gray-200 bg-white p-6 shadow-card transition-all duration-200 hover:border-gray-300 hover:shadow-card-hover sm:p-7">
+              <div class="flex flex-col justify-between gap-2 sm:flex-row sm:items-baseline">
+                <div>
+                  <h3 class="font-display text-lg font-bold text-ink">
+                    Graphic Designer &amp; Process Automation Specialist <span class="font-medium text-muted">at</span> BSUIR
+                  </h3>
+                  <p class="mt-0.5 text-sm text-subtle">Belarusian State University of Informatics and Radioelectronics · Belarus</p>
+                </div>
+                <time class="inline-flex w-fit items-center rounded-full border border-gray-200 bg-gray-50 px-3 py-1 font-mono text-xs font-medium text-muted">
+                  Dec 2022 – May 2024
+                </time>
+              </div>
+
+              <ul class="mt-5 space-y-2.5 text-[15px] leading-relaxed text-muted">
+                <li class="flex gap-3">
+                  <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-gray-400" aria-hidden="true"></span>
+                  <span>
+                    Automated internal educational content workflows using Python scripts and integrated AI tools to accelerate course material production.
+                  </span>
+                </li>
+                <li class="flex gap-3">
+                  <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-gray-400" aria-hidden="true"></span>
+                  <span>
+                    Developed responsive HTML/CSS layouts for digital learning resources, authored interactive Moodle LMS assessments, and designed vector graphics in Adobe Illustrator.
+                  </span>
+                </li>
+              </ul>
+            </article>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 4. FEATURED PROJECTS (2-COLUMN CARD GRID) -->
+    <section id="projects" class="scroll-mt-20 border-b border-gray-200/80 py-16 sm:py-24">
+      <div class="mx-auto max-w-5xl px-5 sm:px-8">
+        <div class="reveal flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
+          <div>
+            <p class="font-mono text-xs font-medium uppercase tracking-widest text-accent">03 / Featured Projects</p>
+            <h2 class="mt-3 font-display text-2xl font-bold tracking-tight text-ink sm:text-3xl">
+              Selected Engineering Work
+            </h2>
+          </div>
+          <p class="max-w-sm text-sm text-muted">
+            Production systems, AI automation pipelines, and modernization initiatives delivered across enterprise and client engagements.
+          </p>
+        </div>
+
+        <div class="reveal mt-10 grid grid-cols-1 gap-6 md:grid-cols-2">
+          <!-- Project 1 -->
+          <article class="group flex flex-col justify-between rounded-2xl border border-gray-200 bg-white p-6 shadow-card transition-all duration-200 hover:-translate-y-0.5 hover:border-accent-border hover:shadow-card-hover sm:p-7">
+            <div>
+              <div class="flex items-center justify-between gap-3">
+                <span class="inline-flex items-center rounded-md bg-accent-soft px-2.5 py-1 font-mono text-[11px] font-semibold uppercase tracking-wider text-accent">
+                  AI Engineering · 87% POC
+                </span>
+                <span class="font-mono text-xs text-subtle">2025 – 2026</span>
+              </div>
+
+              <h3 class="mt-4 font-display text-xl font-bold text-ink transition-colors group-hover:text-accent">
+                Autonomous Jira-to-PR &amp; Bugfix Pipeline
+              </h3>
+              <p class="mt-2.5 text-[15px] leading-relaxed text-muted">
+                End-to-end autonomous AI engineering workflow and bugfix agent POC (87% success rate) connecting Claude, Codex, custom skills, and MCP integrations to triage tickets and open verified pull requests.
+              </p>
+
+              <div class="mt-5 flex flex-wrap gap-1.5">
+                <span class="rounded border border-gray-200 bg-gray-50 px-2 py-0.5 font-mono text-[11px] text-muted">Claude</span>
+                <span class="rounded border border-gray-200 bg-gray-50 px-2 py-0.5 font-mono text-[11px] text-muted">Codex</span>
+                <span class="rounded border border-gray-200 bg-gray-50 px-2 py-0.5 font-mono text-[11px] text-muted">MCP</span>
+                <span class="rounded border border-gray-200 bg-gray-50 px-2 py-0.5 font-mono text-[11px] text-muted">Playwright</span>
+                <span class="rounded border border-gray-200 bg-gray-50 px-2 py-0.5 font-mono text-[11px] text-muted">CI/CD</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="group flex flex-col justify-between rounded-2xl border border-gray-200 bg-white p-6 shadow-card transition-all duration-200 hover:-translate-y-0.5 hover:border-accent-border hover:shadow-card-hover sm:p-7">
+            <div>
+              <div class="flex items-center justify-between gap-3">
+                <span class="inline-flex items-center rounded-md bg-gray-100 px-2.5 py-1 font-mono text-[11px] font-semibold uppercase tracking-wider text-ink">
+                  Production Web App
+                </span>
+                <span class="font-mono text-xs text-subtle">2023 – 2024</span>
+              </div>
+
+              <h3 class="mt-4 font-display text-xl font-bold text-ink transition-colors group-hover:text-accent">
+                Multi-City Digital Menu &amp; Admin Platform
+              </h3>
+              <p class="mt-2.5 text-[15px] leading-relaxed text-muted">
+                Production web-based digital menu and custom staff administration platform built for a hospitality chain operating across Minsk, Batumi, and Tbilisi.
+              </p>
+
+              <div class="mt-5 flex flex-wrap gap-1.5">
+                <span class="rounded border border-gray-200 bg-gray-50 px-2 py-0.5 font-mono text-[11px] text-muted">Python</span>
+                <span class="rounded border border-gray-200 bg-gray-50 px-2 py-0.5 font-mono text-[11px] text-muted">Flask</span>
+                <span class="rounded border border-gray-200 bg-gray-50 px-2 py-0.5 font-mono text-[11px] text-muted">SQLAlchemy</span>
+                <span class="rounded border border-gray-200 bg-gray-50 px-2 py-0.5 font-mono text-[11px] text-muted">JavaScript</span>
+                <span class="rounded border border-gray-200 bg-gray-50 px-2 py-0.5 font-mono text-[11px] text-muted">jQuery</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3 (Full-width featured editorial card on 2-column grid) -->
+          <article class="group flex flex-col justify-between rounded-2xl border border-gray-200 bg-white p-6 shadow-card transition-all duration-200 hover:-translate-y-0.5 hover:border-accent-border hover:shadow-card-hover sm:p-7 md:col-span-2">
+            <div class="grid gap-6 md:grid-cols-12 md:items-center">
+              <div class="md:col-span-8">
+                <div class="flex items-center gap-3">
+                  <span class="inline-flex items-center rounded-md bg-gray-100 px-2.5 py-1 font-mono text-[11px] font-semibold uppercase tracking-wider text-ink">
+                    Legacy Modernization &amp; Performance
+                  </span>
+                  <span class="font-mono text-xs text-subtle">2025 – 2026</span>
+                </div>
+
+                <h3 class="mt-4 font-display text-xl font-bold text-ink transition-colors group-hover:text-accent">
+                  AI-Driven Classic ASP Migration &amp; JMeter Profiling Suite
+                </h3>
+                <p class="mt-2.5 text-[15px] leading-relaxed text-muted">
+                  Combined custom Coding Agent conversion skills to migrate legacy Classic ASP codebases to PHP with an Apache JMeter page profiling solution to isolate performance bottlenecks across enterprise workloads.
+                </p>
+              </div>
+
+              <div class="flex flex-col justify-between gap-5 md:col-span-4 md:border-l md:border-gray-100 md:pl-6">
+                <div class="flex flex-wrap gap-1.5">
+                  <span class="rounded border border-gray-200 bg-gray-50 px-2 py-0.5 font-mono text-[11px] text-muted">C# / .NET</span>
+                  <span class="rounded border border-gray-200 bg-gray-50 px-2 py-0.5 font-mono text-[11px] text-muted">Classic ASP</span>
+                  <span class="rounded border border-gray-200 bg-gray-50 px-2 py-0.5 font-mono text-[11px] text-muted">PHP</span>
+                  <span class="rounded border border-gray-200 bg-gray-50 px-2 py-0.5 font-mono text-[11px] text-muted">Apache JMeter</span>
+                  <span class="rounded border border-gray-200 bg-gray-50 px-2 py-0.5 font-mono text-[11px] text-muted">Docker</span>
+                  <span class="rounded border border-gray-200 bg-gray-50 px-2 py-0.5 font-mono text-[11px] text-muted">Azure</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 4 -->
+          <article class="group flex flex-col justify-between rounded-2xl border border-gray-200 bg-white p-6 shadow-card transition-all duration-200 hover:-translate-y-0.5 hover:border-accent-border hover:shadow-card-hover sm:p-7">
+            <div>
+              <div class="flex items-center justify-between gap-3">
+                <span class="inline-flex items-center rounded-md bg-accent-soft px-2.5 py-1 font-mono text-[11px] font-semibold uppercase tracking-wider text-accent">
+                  Full-Stack Edge App
+                </span>
+                <span class="font-mono text-xs text-subtle">2026</span>
+              </div>
+
+              <h3 class="mt-4 font-display text-xl font-bold text-ink transition-colors group-hover:text-accent">
+                Interactive Wedding Invitation &amp; Event Platform
+              </h3>
+              <p class="mt-2.5 text-[15px] leading-relaxed text-muted">
+                Full-stack interactive wedding invitation featuring RSVP management, a gift wishlist, Telegram group onboarding, and a full admin panel with print-ready guest invitation autofit on the Cloudflare edge.
+              </p>
+
+              <div class="mt-5 flex flex-wrap gap-1.5">
+                <span class="rounded border border-gray-200 bg-gray-50 px-2 py-0.5 font-mono text-[11px] text-muted">React</span>
+                <span class="rounded border border-gray-200 bg-gray-50 px-2 py-0.5 font-mono text-[11px] text-muted">TypeScript</span>
+                <span class="rounded border border-gray-200 bg-gray-50 px-2 py-0.5 font-mono text-[11px] text-muted">Cloudflare Pages</span>
+                <span class="rounded border border-gray-200 bg-gray-50 px-2 py-0.5 font-mono text-[11px] text-muted">D1 / R2</span>
+                <span class="rounded border border-gray-200 bg-gray-50 px-2 py-0.5 font-mono text-[11px] text-muted">Playwright</span>
+              </div>
+            </div>
+
+            <div class="mt-6 flex items-center gap-5 border-t border-gray-100 pt-4 text-sm font-semibold">
+              <a
+                href="https://denisandmarina.onwedding.app/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center gap-1.5 text-accent transition-colors hover:text-accent-hover focus:outline-none focus-visible:ring-2 focus-visible:ring-accent rounded"
+                aria-label="Live Demo for Interactive Wedding Invitation and Event Platform (opens in new tab)"
+              >
+                <svg class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+                </svg>
+                Live Demo
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 5 -->
+          <article class="group flex flex-col justify-between rounded-2xl border border-gray-200 bg-white p-6 shadow-card transition-all duration-200 hover:-translate-y-0.5 hover:border-accent-border hover:shadow-card-hover sm:p-7">
+            <div>
+              <div class="flex items-center justify-between gap-3">
+                <span class="inline-flex items-center rounded-md bg-gray-100 px-2.5 py-1 font-mono text-[11px] font-semibold uppercase tracking-wider text-ink">
+                  .NET 10 · Telegram Bot
+                </span>
+                <span class="font-mono text-xs text-subtle">2026</span>
+              </div>
+
+              <h3 class="mt-4 font-display text-xl font-bold text-ink transition-colors group-hover:text-accent">
+                Praznas Theatre Seat Reservation Bot
+              </h3>
+              <p class="mt-2.5 text-[15px] leading-relaxed text-muted">
+                Telegram bot for an immersive theatre featuring interactive seat booking, dynamic on-the-fly seating scheme generation, automated waitlist queues, and an in-chat admin panel with broadcasts and CSV exports.
+              </p>
+
+              <div class="mt-5 flex flex-wrap gap-1.5">
+                <span class="rounded border border-gray-200 bg-gray-50 px-2 py-0.5 font-mono text-[11px] text-muted">C# / .NET 10</span>
+                <span class="rounded border border-gray-200 bg-gray-50 px-2 py-0.5 font-mono text-[11px] text-muted">ASP.NET Core</span>
+                <span class="rounded border border-gray-200 bg-gray-50 px-2 py-0.5 font-mono text-[11px] text-muted">EF Core</span>
+                <span class="rounded border border-gray-200 bg-gray-50 px-2 py-0.5 font-mono text-[11px] text-muted">SQLite</span>
+                <span class="rounded border border-gray-200 bg-gray-50 px-2 py-0.5 font-mono text-[11px] text-muted">ImageSharp</span>
+                <span class="rounded border border-gray-200 bg-gray-50 px-2 py-0.5 font-mono text-[11px] text-muted">Docker</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. EDUCATION & CERTIFICATIONS -->
+    <section id="education" class="scroll-mt-20 border-b border-gray-200/80 py-16 sm:py-24">
+      <div class="mx-auto max-w-5xl px-5 sm:px-8">
+        <div class="reveal">
+          <p class="font-mono text-xs font-medium uppercase tracking-widest text-accent">04 / Education &amp; Credentials</p>
+          <h2 class="mt-3 font-display text-2xl font-bold tracking-tight text-ink sm:text-3xl">
+            Education &amp; Certifications
+          </h2>
+        </div>
+
+        <div class="reveal mt-10 grid gap-6 lg:grid-cols-12">
+          <!-- Degree Card -->
+          <div class="rounded-2xl border border-gray-200 bg-white p-6 shadow-card lg:col-span-5 sm:p-7">
+            <span class="inline-flex items-center rounded-md bg-accent-soft px-2.5 py-1 font-mono text-[11px] font-semibold uppercase tracking-wider text-accent">
+              University Degree
+            </span>
+            <h3 class="mt-4 font-display text-lg font-bold text-ink">
+              Degree in Programmer-Marketing
+            </h3>
+            <p class="mt-1 text-sm font-medium text-muted">
+              Faculty of Engineering and Economics
+            </p>
+            <p class="mt-3 text-sm text-subtle">
+              Belarusian State University of Informatics and Radioelectronics (BSUIR) · Minsk, Belarus
+            </p>
+            <p class="mt-4 inline-flex items-center rounded-full border border-gray-200 bg-gray-50 px-3 py-1 font-mono text-xs font-medium text-ink">
+              Graduated 2025
+            </p>
+
+            <!-- Languages Summary -->
+            <div class="mt-6 border-t border-gray-100 pt-5">
+              <h4 class="font-mono text-[11px] font-semibold uppercase tracking-wider text-subtle">Languages</h4>
+              <ul class="mt-3 flex flex-wrap gap-2 text-sm">
+                <li class="rounded-md border border-gray-200 bg-gray-50 px-3 py-1 font-semibold text-ink">Russian</li>
+                <li class="rounded-md border border-gray-200 bg-gray-50 px-3 py-1 font-semibold text-ink">English</li>
+                <li class="rounded-md border border-gray-200 bg-gray-50 px-3 py-1 font-semibold text-ink">French</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Certifications List -->
+          <div class="space-y-4 lg:col-span-7">
+            <article class="flex flex-col justify-between gap-2 rounded-2xl border border-gray-200 bg-white p-5 shadow-card transition-colors hover:border-gray-300 sm:flex-row sm:items-center sm:p-6">
+              <div>
+                <h3 class="font-display text-base font-bold text-ink">
+                  Syberry English for Communication Course (B2)
+                </h3>
+                <p class="mt-1 text-sm text-muted">Syberry</p>
+              </div>
+              <span class="w-fit rounded-full border border-gray-200 bg-gray-50 px-3 py-1 font-mono text-xs font-medium text-muted">
+                2026
+              </span>
+            </article>
+
+            <article class="flex flex-col justify-between gap-2 rounded-2xl border border-gray-200 bg-white p-5 shadow-card transition-colors hover:border-gray-300 sm:flex-row sm:items-center sm:p-6">
+              <div>
+                <h3 class="font-display text-base font-bold text-ink">
+                  .NET Development Training
+                </h3>
+                <p class="mt-1 text-sm text-muted">EPAM Training Center, Belarus</p>
+              </div>
+              <span class="w-fit rounded-full border border-gray-200 bg-gray-50 px-3 py-1 font-mono text-xs font-medium text-muted">
+                2022
+              </span>
+            </article>
+
+            <article class="flex flex-col justify-between gap-2 rounded-2xl border border-gray-200 bg-white p-5 shadow-card transition-colors hover:border-gray-300 sm:flex-row sm:items-center sm:p-6">
+              <div>
+                <h3 class="font-display text-base font-bold text-ink">
+                  DELF B2 French Certification
+                </h3>
+                <p class="mt-1 text-sm text-muted">France Éducation international</p>
+              </div>
+              <span class="w-fit rounded-full border border-gray-200 bg-gray-50 px-3 py-1 font-mono text-xs font-medium text-muted">
+                2021
+              </span>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 6. CONTACT FOOTER -->
+  <footer id="contact" class="scroll-mt-20 bg-ink text-white">
+    <div class="mx-auto max-w-5xl px-5 py-16 sm:px-8 sm:py-24">
+      <div class="grid gap-10 lg:grid-cols-12 lg:items-end">
+        <div class="lg:col-span-7">
+          <p class="font-mono text-xs font-medium uppercase tracking-widest text-blue-400">05 / Contact</p>
+          <h2 class="mt-3 font-display text-3xl font-bold tracking-tight text-white sm:text-4xl">
+            Let&rsquo;s build something dependable together.
+          </h2>
+          <p class="mt-4 max-w-xl text-base leading-relaxed text-gray-300">
+            I&rsquo;m open to full-time office, remote, and relocation opportunities as a .NET AI Software Engineer. Copy my email below or reach out directly on LinkedIn or Telegram.
+          </p>
+
+          <!-- Direct Email Copy-to-Clipboard & Mailto -->
+          <div class="mt-8 flex flex-wrap items-center gap-3">
+            <button
+              id="copy-email-btn"
+              type="button"
+              data-email="timchaura@gmail.com"
+              class="inline-flex items-center gap-2.5 rounded-lg bg-accent px-5 py-3 text-sm font-semibold text-white shadow-sm transition-all duration-200 hover:bg-blue-600 focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-400 focus-visible:ring-offset-2 focus-visible:ring-offset-ink"
+              aria-label="Copy email address timchaura@gmail.com to clipboard"
+            >
+              <svg id="copy-icon" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" />
+              </svg>
+              <svg id="check-icon" class="hidden h-4 w-4 text-emerald-300" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+              </svg>
+              <span id="copy-email-label">Copy timchaura@gmail.com</span>
+            </button>
+
+            <a
+              href="mailto:timchaura@gmail.com"
+              class="inline-flex items-center gap-2 rounded-lg border border-gray-700 bg-gray-800/60 px-5 py-3 text-sm font-semibold text-gray-100 transition-colors hover:border-gray-500 hover:bg-gray-800 focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-400 focus-visible:ring-offset-2 focus-visible:ring-offset-ink"
+              aria-label="Open default email client to write to timchaura@gmail.com"
+            >
+              Send Email
+            </a>
+          </div>
+
+          <p id="copy-status" class="mt-3 min-h-[20px] text-xs font-medium text-emerald-400" role="status" aria-live="polite"></p>
+        </div>
+
+        <!-- Direct Details & Socials -->
+        <div class="space-y-4 rounded-2xl border border-gray-800 bg-gray-900/70 p-6 lg:col-span-5">
+          <div>
+            <p class="font-mono text-[11px] uppercase tracking-wider text-gray-400">Direct Channels</p>
+            <ul class="mt-3 space-y-3 text-sm">
+              <li>
+                <a
+                  href="tel:+375445997155"
+                  class="inline-flex items-center gap-2.5 text-gray-200 transition-colors hover:text-white"
+                  aria-label="Call +375 44 599 71 55"
+                >
+                  <span class="font-mono text-xs text-gray-400">TEL</span>
+                  <span>+375 (44) 599-71-55</span>
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://www.linkedin.com/in/timofei-chaura"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="inline-flex items-center gap-2.5 text-gray-200 transition-colors hover:text-blue-400"
+                  aria-label="LinkedIn profile (opens in new tab)"
+                >
+                  <span class="font-mono text-xs text-gray-400">IN</span>
+                  <span>linkedin.com/in/timofei-chaura</span>
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://t.me/tim_chaura"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="inline-flex items-center gap-2.5 text-gray-200 transition-colors hover:text-blue-400"
+                  aria-label="Telegram handle @tim_chaura (opens in new tab)"
+                >
+                  <span class="font-mono text-xs text-gray-400">TG</span>
+                  <span>@tim_chaura</span>
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bottom Bar -->
+      <div class="mt-14 flex flex-col items-start justify-between gap-4 border-t border-gray-800 pt-8 text-xs text-gray-400 sm:flex-row sm:items-center">
+        <p>&copy; <span id="current-year">2026</span> Timofei Chaura. Built with AI.</p>
+        <a
+          href="#hero"
+          class="inline-flex items-center gap-1.5 font-medium text-gray-300 transition-colors hover:text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-400 rounded"
+        >
+          Back to top
+          <svg class="h-3.5 w-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M5 15l7-7 7 7" />
+          </svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Minimal Vanilla JS: Mobile Menu, Smooth Scroll, Clipboard & Subtle Reveals -->
+  <script>
+    (function () {
+      'use strict';
+
+      // 1. Mobile Navigation Drawer
+      var menuToggle = document.getElementById('mobile-menu-toggle');
+      var mobileMenu = document.getElementById('mobile-menu');
+      var iconOpen = document.getElementById('menu-icon-open');
+      var iconClose = document.getElementById('menu-icon-close');
+
+      function setMenuState(isOpen) {
+        if (!menuToggle || !mobileMenu) return;
+        menuToggle.setAttribute('aria-expanded', String(isOpen));
+        mobileMenu.classList.toggle('hidden', !isOpen);
+        if (iconOpen && iconClose) {
+          iconOpen.classList.toggle('hidden', isOpen);
+          iconClose.classList.toggle('hidden', !isOpen);
+        }
+      }
+
+      if (menuToggle && mobileMenu) {
+        menuToggle.addEventListener('click', function () {
+          var expanded = menuToggle.getAttribute('aria-expanded') === 'true';
+          setMenuState(!expanded);
+        });
+
+        document.addEventListener('keydown', function (event) {
+          if (event.key === 'Escape' && menuToggle.getAttribute('aria-expanded') === 'true') {
+            setMenuState(false);
+            menuToggle.focus();
+          }
+        });
+      }
+
+      // 2. Smooth Scrolling for Anchor Links
+      var anchorLinks = document.querySelectorAll('a[href^="#"]');
+      anchorLinks.forEach(function (link) {
+        link.addEventListener('click', function (event) {
+          var targetId = link.getAttribute('href');
+          if (!targetId || targetId === '#') return;
+          var targetEl = document.querySelector(targetId);
+          if (!targetEl) return;
+
+          event.preventDefault();
+          setMenuState(false);
+          targetEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        });
+      });
+
+      // 3. Copy Email to Clipboard
+      var copyBtn = document.getElementById('copy-email-btn');
+      var copyLabel = document.getElementById('copy-email-label');
+      var copyIcon = document.getElementById('copy-icon');
+      var checkIcon = document.getElementById('check-icon');
+      var copyStatus = document.getElementById('copy-status');
+      var copyResetTimer = null;
+
+      function showCopiedFeedback(email) {
+        if (copyLabel) copyLabel.textContent = 'Copied to clipboard!';
+        if (copyIcon) copyIcon.classList.add('hidden');
+        if (checkIcon) checkIcon.classList.remove('hidden');
+        if (copyStatus) copyStatus.textContent = email + ' copied to your clipboard.';
+
+        clearTimeout(copyResetTimer);
+        copyResetTimer = setTimeout(function () {
+          if (copyLabel) copyLabel.textContent = 'Copy ' + email;
+          if (copyIcon) copyIcon.classList.remove('hidden');
+          if (checkIcon) checkIcon.classList.add('hidden');
+          if (copyStatus) copyStatus.textContent = '';
+        }, 2600);
+      }
+
+      function fallbackCopy(text) {
+        var textarea = document.createElement('textarea');
+        textarea.value = text;
+        textarea.setAttribute('readonly', '');
+        textarea.style.position = 'fixed';
+        textarea.style.opacity = '0';
+        document.body.appendChild(textarea);
+        textarea.select();
+        var copied = false;
+        try {
+          copied = document.execCommand('copy');
+        } catch (err) {
+          copied = false;
+        }
+        document.body.removeChild(textarea);
+        return copied;
+      }
+
+      if (copyBtn) {
+        copyBtn.addEventListener('click', function () {
+          var email = copyBtn.getAttribute('data-email') || 'timchaura@gmail.com';
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(email).then(
+              function () {
+                showCopiedFeedback(email);
+              },
+              function () {
+                if (fallbackCopy(email)) showCopiedFeedback(email);
+              }
+            );
+          } else if (fallbackCopy(email)) {
+            showCopiedFeedback(email);
+          }
+        });
+      }
+
+      // 4. Header Elevation on Scroll
+      var header = document.getElementById('site-header');
+      if (header) {
+        window.addEventListener(
+          'scroll',
+          function () {
+            header.classList.toggle('shadow-sm', window.scrollY > 12);
+          },
+          { passive: true }
+        );
+      }
+
+      // 5. Dynamic Footer Year
+      var yearEl = document.getElementById('current-year');
+      if (yearEl) {
+        yearEl.textContent = String(new Date().getFullYear());
+      }
+    })();
+  </script>
 </body>
 </html>

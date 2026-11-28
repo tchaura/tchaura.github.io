@@ -1,2 +1,5 @@
 # tchaura.github.io
-Simple landing page about myself
+
+Personal CV and engineering portfolio for Timofei Chaura — .NET AI Software Engineer.
+
+Live at: https://tchaura.github.io/
