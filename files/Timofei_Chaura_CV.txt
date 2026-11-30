@@ -1,9 +1,11 @@
 TIMOFEI CHAURA
+.NET Software Engineer
+Backend & Full-Stack (C#, TypeScript, React) | AI-Assisted Engineering & Microsoft Azure
 Gomel, Belarus (Remote / Open to Relocation)
-+375 (44) 599-71-55 | timchaura@gmail.com | linkedin.com/in/timofei-chaura | Telegram: @tim_chaura
+timchaura@gmail.com | linkedin.com/in/timofei-chaura | Telegram: @tim_chaura
 
 PROFESSIONAL SUMMARY
-Mid-level .NET & Fullstack Software Engineer with 2.5+ years of hands-on development experience building scalable web applications, modernizing legacy systems, and integrating AI-driven engineering workflows. Proven track record across C#/.NET (ASP.NET Core, .NET Framework, Entity Framework), frontend frameworks (React, TypeScript, Aurelia UI), and cloud/DevOps tooling (Microsoft Azure, Docker, CI/CD). Experienced in designing autonomous AI coding, QA, and bugfix pipelines (Claude, Codex, MCP) that streamline delivery and improve code quality.
+Mid-level .NET Software Engineer with 2.5+ years of hands-on software engineering experience building scalable web applications, modernizing legacy systems, and integrating AI-driven engineering workflows. Proven track record across C#/.NET (ASP.NET Core, .NET Framework, Entity Framework), frontend technologies (TypeScript, React, Aurelia UI), and cloud/DevOps tooling (Microsoft Azure, Docker, CI/CD). Experienced in designing autonomous AI coding, QA, and bugfix pipelines (Claude, Codex, MCP) that streamline delivery and improve code quality.
 
 TECHNICAL SKILLS
 - Languages & Backend: C#, ASP.NET Core, ASP.NET, .NET Framework, Entity Framework, MediatR, LINQ, MAUI, WPF, Classic ASP, PHP, Python (Flask, SQLAlchemy), Node.js
